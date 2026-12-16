@@ -1,0 +1,1 @@
+{"name":"power-garden-dev-checks","private":true,"version":"4.0.0","description":"Optional development checks; not needed to play","devDependencies":{"@napi-rs/canvas":"0.1.100"}}

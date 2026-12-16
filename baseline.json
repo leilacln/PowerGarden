@@ -1,0 +1,67 @@
+{
+  "states": [
+    {
+      "state": 1,
+      "location": "Inlet",
+      "T_K": 300.0,
+      "P_kPa": 100.0,
+      "h_kJ_kg": 301.49999999999994,
+      "s_relative_kJ_kgK": 0.0,
+      "v_m3_kg": 0.861,
+      "mass_flow_kg_s": 1.0
+    },
+    {
+      "state": 2,
+      "location": "Compressor outlet",
+      "T_K": 544.4215385053383,
+      "P_kPa": 600.0,
+      "h_kJ_kg": 547.1436461978649,
+      "s_relative_kJ_kgK": 0.08468609821517747,
+      "v_m3_kg": 0.26041496925172014,
+      "mass_flow_kg_s": 1.0
+    },
+    {
+      "state": 3,
+      "location": "Heater outlet",
+      "T_K": 1240.9389514406616,
+      "P_kPa": 576.0,
+      "h_kJ_kg": 1247.1436461978649,
+      "s_relative_kJ_kgK": 0.924421266641416,
+      "v_m3_kg": 0.6183150678185241,
+      "mass_flow_kg_s": 1.0
+    },
+    {
+      "state": 4,
+      "location": "Exhaust",
+      "T_K": 821.0132482955393,
+      "P_kPa": 100.0,
+      "h_kJ_kg": 825.1183145370169,
+      "s_relative_kJ_kgK": 1.0117905553022317,
+      "v_m3_kg": 2.3563080226081974,
+      "mass_flow_kg_s": 1.0
+    }
+  ],
+  "compressor_kw": 245.64364619786494,
+  "turbine_kw": 422.02533166084794,
+  "net_kw": 176.381685462983,
+  "turbine_flow": {
+    "area_m2": 0.1,
+    "inlet_velocity_m_s": 6.183150678185241,
+    "outlet_velocity_m_s": 23.563080226081972
+  },
+  "heat_kw": 700.0,
+  "exhaust_kw": 523.6183145370169,
+  "efficiency": 0.25197383637569,
+  "back_work_ratio": 0.582059008711997,
+  "residuals_kw": {
+    "Compressor": 0.0,
+    "Heater": 1.1368683772161603e-13,
+    "Turbine": 0.0,
+    "Overall": 1.1368683772161603e-13
+  },
+  "mass_residual_kg_s": 0.0,
+  "normalized_energy_residual": 1.6240976817373719e-16,
+  "warnings": [
+    "Constant specific heats are an instructional approximation, with increasing error at high temperature."
+  ]
+}

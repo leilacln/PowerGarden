@@ -1,0 +1,32 @@
+[
+  {
+    "investigation": "ratio",
+    "best_valid_net_kw": 222.21302663472204,
+    "parameter_at_best": 13.45858585858586,
+    "max_normalized_residual": 3.2481953634747437e-16
+  },
+  {
+    "investigation": "heat_kw",
+    "best_valid_net_kw": 226.6279963987539,
+    "parameter_at_best": 848.4848484848485,
+    "max_normalized_residual": 3.1974423109204507e-16
+  },
+  {
+    "investigation": "mass_flow",
+    "best_valid_net_kw": 187.38055462245217,
+    "parameter_at_best": 0.8181818181818181,
+    "max_normalized_residual": 3.2481953634747437e-16
+  },
+  {
+    "investigation": "eta_c",
+    "best_valid_net_kw": 205.63518240391497,
+    "parameter_at_best": 1.0,
+    "max_normalized_residual": 3.2481953634747437e-16
+  },
+  {
+    "investigation": "eta_t",
+    "best_valid_net_kw": 245.08348364033037,
+    "parameter_at_best": 1.0,
+    "max_normalized_residual": 3.2481953634747437e-16
+  }
+]
