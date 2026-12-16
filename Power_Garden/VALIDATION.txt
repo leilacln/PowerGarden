@@ -1,0 +1,9 @@
+Power Garden v4 validation
+
+18 Python model, mission and HTTP tests: PASS.
+Frontend scripts with real Python HTTP solver and native canvas rendering: PASS.
+Tutorial, six failing starts and six passing designs, sequential locks, static briefs, reward collection, persistence, inspectors, art pause, stopped/invalid/stale submission rejection, five tabs, 60-point study, invalid backup rejection and verified restore checked.
+HTML identifiers: unique. ZIP integrity: checked during packaging.
+
+These checks use a simulated DOM and native canvas, not a real browser.
+Real-browser visual layout and screen-reader behavior have not been audited in this environment.

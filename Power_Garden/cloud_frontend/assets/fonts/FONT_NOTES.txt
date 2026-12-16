@@ -1,0 +1,3 @@
+VCR_OSD_MONO_1.001.ttf was supplied by the project owner and is bundled unmodified.
+The original FlowSans, FlowDisplay and FlowMono files are retained as fallbacks;
+the accompanying LICENSE.txt applies to those original bundled fonts.
